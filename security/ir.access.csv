@@ -1,0 +1,3 @@
+id,name,model_id,group_id/id,operation,domain
+access_sale_order,Sale Order Access,sale.order,base.group_user,crud,
+access_order_line_wizard,Order Line Wizard Access,order.line.import.wizard,base.group_user,crud,
